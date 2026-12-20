@@ -15,7 +15,7 @@ import time
 
 MEM_DIR = r'C:/Users/Administrator/WorkBuddy/2026-06-02-23-41-51/.workbuddy/memory'
 RANGES = {'event': (450, 550, 500), 'list': (400, 900, 500)}
-SIGN = '与天 · 原创写作技能'
+SIGN = '云澈 · 原创写作技能'
 
 
 def count(path):
