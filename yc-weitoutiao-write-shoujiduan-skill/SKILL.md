@@ -1,5 +1,5 @@
 ---
-name: YT-NX-weitoutiao-write-skill
+name: yc-weitoutiao-write-skill
 description: |
   专属爆款微头条写作技能（整合选题+写作+优化+入库全流程）。当用户需要：出选题、写标题、
   写微头条、帮我写一篇、按我的风格写、优化文章去AI味，或任何涉及450-550字微头条原创内容
@@ -7,7 +7,7 @@ description: |
   通过朱雀检测（0% AI），写作风格高度一致。
 ---
 
-# YT-NX-weitoutiao-write-skill — 爆款微头条写作技能
+# yc-weitoutiao-write-skill — 爆款微头条写作技能
 
 ## 工作流路由表（最高优先级，加载后第一时间读取）
 
@@ -23,10 +23,10 @@ description: |
 >
 > ⚠️ 环节⑤批量写稿详细流程见模块五「批量写稿」章节。
 >
-> ⚠️ **使用指南**：当用户只调用 @skill:YT-NX-weitoutiao-write-skill 但没有给出具体指令（没有说出标题/写微头条/优化/批量写稿等），则输出以下使用指南：
+> ⚠️ **使用指南**：当用户只调用 @skill:yc-weitoutiao-write-skill 但没有给出具体指令（没有说出标题/写微头条/优化/批量写稿等），则输出以下使用指南：
 
 ```
-YT-NX 微头条写作技能已加载，支持以下功能：
+云澈 微头条写作技能已加载，支持以下功能：
 
 1️⃣ 出标题
 说"出标题"或"出5个微头条主题"
