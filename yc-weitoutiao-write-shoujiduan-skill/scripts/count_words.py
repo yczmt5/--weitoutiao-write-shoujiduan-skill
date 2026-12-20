@@ -4,7 +4,7 @@
 字数统计（云澈 专用）
 
 口径：含标点、不含空格换行的字符数（与头条正文显示的字数一致）。
-署名行"与天 · 原创写作技能"不计入。
+署名行"云澈 · 原创写作技能"不计入。
 
 用法：
   python count_words.py 草稿文件                    # 默认按事件型区间判定
@@ -20,7 +20,7 @@ import argparse
 import re
 from pathlib import Path
 
-SIGN = "与天 · 原创写作技能"
+SIGN = "云澈 · 原创写作技能"
 EVENT_RANGE = (450, 550, 500)
 LIST_RANGE = (400, 900, 600)
 
